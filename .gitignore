@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded model and local data
+models/
+data/
+YawDD_dataset/
+
+# outputs
+*.csv
+recordings/
